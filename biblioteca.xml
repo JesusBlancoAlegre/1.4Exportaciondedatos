@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<biblioteca>
+  <informacion>
+    <nombre>Biblioteca Municipal</nombre>
+    <fecha>2025-10-27</fecha>
+    <totalLibros>7</totalLibros>
+  </informacion>
+  <categorias>
+    <categoria nombre="Ficción" totalLibros="3">
+      <libro isbn="978-84-123" disponible="true">
+        <titulo>El Quijote</titulo>
+        <autor>Miguel de Cervantes</autor>
+        <anio>1605</anio>
+        <paginas>863</paginas>
+        <prestamos>150</prestamos>
+      </libro>
+      <libro isbn="978-84-456" disponible="false">
+        <titulo>Cien años de soledad</titulo>
+        <autor>Gabriel García Márquez</autor>
+        <anio>1967</anio>
+        <paginas>471</paginas>
+        <prestamos>98</prestamos>
+      </libro>
+      <libro isbn="978-84-222" disponible="true">
+        <titulo>La odisea</titulo>
+        <autor>Homero</autor>
+        <anio>-800</anio>
+        <paginas>500</paginas>
+        <prestamos>40</prestamos>
+      </libro>
+      <estadisticas>
+        <totalPrestamos>288</totalPrestamos>
+        <prestamosMedio>96,00</prestamosMedio>
+      </estadisticas>
+    </categoria>
+    <categoria nombre="Ciencia" totalLibros="3">
+      <libro isbn="978-84-789" disponible="true">
+        <titulo>Breve historia del tiempo</titulo>
+        <autor>Stephen Hawking</autor>
+        <anio>1988</anio>
+        <paginas>256</paginas>
+        <prestamos>72</prestamos>
+      </libro>
+      <libro isbn="978-84-999" disponible="false">
+        <titulo>El origen de las especies</titulo>
+        <autor>Charles Darwin</autor>
+        <anio>1859</anio>
+        <paginas>502</paginas>
+        <prestamos>63</prestamos>
+      </libro>
+      <libro isbn="978-84-333" disponible="true">
+        <titulo>Cosmos</titulo>
+        <autor>Carl Sagan</autor>
+        <anio>1980</anio>
+        <paginas>384</paginas>
+        <prestamos>120</prestamos>
+      </libro>
+      <estadisticas>
+        <totalPrestamos>255</totalPrestamos>
+        <prestamosMedio>85,00</prestamosMedio>
+      </estadisticas>
+    </categoria>
+    <categoria nombre="Historia" totalLibros="1">
+      <libro isbn="978-84-321" disponible="true">
+        <titulo>El arte de la guerra</titulo>
+        <autor>Sun Tzu</autor>
+        <anio>-500</anio>
+        <paginas>200</paginas>
+        <prestamos>81</prestamos>
+      </libro>
+      <estadisticas>
+        <totalPrestamos>81</totalPrestamos>
+        <prestamosMedio>81,00</prestamosMedio>
+      </estadisticas>
+    </categoria>
+  </categorias>
+  <resumenGlobal>
+    <totalCategorias>3</totalCategorias>
+    <totalLibros>7</totalLibros>
+  </resumenGlobal>
+</biblioteca>

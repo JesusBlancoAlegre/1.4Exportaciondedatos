@@ -1,0 +1,21 @@
+# BIBLIOTECA MUNICIPAL - CATÁLOGO DE LIBROS
+
+# CATEGORÍA: Ficción
+ISBN;Título;Autor;Año;Páginas;Disponible;Préstamos
+978-84-123;El Quijote;Miguel de Cervantes;1605;863;true;150
+978-84-456;Cien años de soledad;Gabriel García Márquez;1967;471;false;98
+978-84-222;La odisea;Homero;-800;500;true;40
+# Subtotal Ficción: 3 libros, 288 préstamos
+
+# CATEGORÍA: Ciencia
+ISBN;Título;Autor;Año;Páginas;Disponible;Préstamos
+978-84-789;Breve historia del tiempo;Stephen Hawking;1988;256;true;72
+978-84-999;El origen de las especies;Charles Darwin;1859;502;false;63
+978-84-333;Cosmos;Carl Sagan;1980;384;true;120
+# Subtotal Ciencia: 3 libros, 255 préstamos
+
+# CATEGORÍA: Historia
+ISBN;Título;Autor;Año;Páginas;Disponible;Préstamos
+978-84-321;El arte de la guerra;Sun Tzu;-500;200;true;81
+# Subtotal Historia: 1 libros, 81 préstamos
+

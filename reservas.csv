@@ -1,0 +1,5 @@
+ID;ClienteID;ClienteNombre;ClienteEmail;HabitacionNum;TipoHabitacion;FechaEntrada;FechaSalida;Noches;PrecioTotal;Estado
+1;1;Juan García;juan@email.com;101;Doble;20/10/2025;23/10/2025;3;270.00;Confirmada
+2;2;María López;maria@email.com;205;Suite;21/10/2025;25/10/2025;4;800.00;Confirmada
+3;3;Ana Pérez;ana@email.com;301;Individual;01/09/2025;03/09/2025;2;120.00;Completada
+4;1;Juan García;juan@email.com;205;Suite;05/11/2025;07/11/2025;2;400.00;Cancelada
